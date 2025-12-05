@@ -1,0 +1,9 @@
+<img width="439" height="748" alt="Снимок экрана 2025-12-05 в 1 37 40 PM" src="https://github.com/user-attachments/assets/a27fdadb-ea18-4e17-bf09-e0a1378c7269" />
+<img width="411" height="730" alt="Снимок экрана 2025-12-05 в 1 37 25 PM" src="https://github.com/user-attachments/assets/3f655e4e-c3de-4b07-a3c0-0ed352b03868" />
+<img width="427" height="782" alt="Снимок экрана 2025-12-05 в 1 37 09 PM" src="https://github.com/user-attachments/assets/713024a3-060b-42cb-a5eb-2145b749aeed" />
+<img width="446" height="799" alt="Снимок экрана 2025-12-05 в 1 36 50 PM" src="https://github.com/user-attachments/assets/692cfea2-a514-4613-b65d-91878bfd43a7" />
+<img width="410" height="769" alt="Снимок экрана 2025-12-05 в 1 36 35 PM" src="https://github.com/user-attachments/assets/2f52b9e4-7303-451b-b1b6-23894ffba222" />
+<img width="389" height="748" alt="Снимок экрана 2025-12-05 в 1 38 33 PM" src="https://github.com/user-attachments/assets/33969bbd-d37c-49aa-aa6a-c78784fbe919" />
+<img width="429" height="773" alt="Снимок экрана 2025-12-05 в 1 38 21 PM" src="https://github.com/user-attachments/assets/84677f40-0eea-44ff-ad2d-b5b774b7c253" />
+<img width="441" height="793" alt="Снимок экрана 2025-12-05 в 1 37 52 PM" src="https://github.com/user-attachments/assets/9629a5f5-f41a-447e-ab2e-4dcf91645073" />
+<img width="421" height="750" alt="Снимок экрана 2025-12-05 в 1 38 05 PM" src="https://github.com/user-attachments/assets/d32eb50b-50fc-4d94-998d-9cc684f6d503" />
